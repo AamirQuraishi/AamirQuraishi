@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="28" viewBox="0 0 1000 28" role="presentation" aria-hidden="true">
+<defs><filter id="g" x="-50%" y="-300%" width="200%" height="700%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<line x1="20" y1="14" x2="980" y2="14" stroke="#123020" stroke-width="2"/>
+<rect x="-140" y="12" width="140" height="4" rx="2" fill="#36c46c" filter="url(#g)"><animate attributeName="x" from="-140" to="1000" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="494" y="8" width="12" height="12" fill="#ff4d5a" transform="rotate(45 500 14)" filter="url(#g)"><animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/></rect>
+</svg>

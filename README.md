@@ -20,6 +20,7 @@
 
 | Project | What it does | Stack | Status |
 |---|---|---|---|
+| [**admit-one**](https://github.com/AamirQuraishi/admit-one) ([live](https://aamirquraishi.github.io/admit-one/)) | Responsive campus event site: search and filter events, read details, register through a validated form and get a ticket. Risograph-poster design with generated SVG posters, dark mode and live countdowns. | HTML, CSS, JavaScript, Local Storage | Done and deployed on GitHub Pages |
 | [**multi-agent_analytics_assistant**](https://github.com/AamirQuraishi/multi-agent_analytics_assistant) | A supervisor agent delegates analytics questions to a data analyst or data scientist agent, running on local models with a chat UI. | Python, CrewAI, Ollama, Streamlit, MCP, DuckDB | MCP server and tests written; connecting them to the agents is next |
 | [**decision-tree-and-XGBoost-optimization**](https://github.com/AamirQuraishi/decision-tree-and-XGBoost-optimization) | Shows an unpruned tree overfitting, fixes it with pruning and 5-fold GridSearchCV, then compares it with XGBoost on movie revenue and Oscar wins. | Python, scikit-learn, XGBoost, Pandas | Done: test R² 0.76 → 0.83 (pruned) → 0.88 (XGBoost) |
 | [**deep_siamese_twin-tower_network_for_resume-jd_matching**](https://github.com/AamirQuraishi/deep_siamese_twin-tower_network_for_resume-jd_matching) | Twin-tower BiLSTM network that scores a resume against a job description as weak, medium or strong. | Python, TensorFlow, Keras | Pipeline runs on placeholder data; real-dataset training is next |

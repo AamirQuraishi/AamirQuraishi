@@ -12,7 +12,7 @@
 
 > I'm a third-year Computer Science and Engineering student, graduating in 2028. I like understanding how software actually works, from data structures and operating systems to how a language model calls a tool.
 >
-> This summer I completed **Machine Learning and Agentic AI** training at **E&ICT Academy, IIT Roorkee**. The projects below came out of that program and a data science bootcamp. I built them with AI coding assistance, and I'm now working through each one line by line so I can explain every part of it.
+> This summer I completed **Machine Learning and Agentic AI** training at **E&ICT Academy, IIT Roorkee**. Several projects below came out of that program and a data science bootcamp. I built them with AI coding assistance, and I'm now working through each one line by line so I can explain every part of it.
 
 <br>
 
@@ -20,6 +20,7 @@
 
 | Project | What it does | Stack | Status |
 |---|---|---|---|
+| [**Viva Boss**](https://github.com/SamarKhan86/openAI_workshop) ([live](https://viva-boss.vercel.app/)) | Adaptive mock vivas from lab notes, with voice or text answers. I built the analytics dashboard and tested the workflow from PDF upload to personalised revision feedback. | Next.js, TypeScript, Recharts | Team project · Campus Rewired at KIIT |
 | [**admit-one**](https://github.com/AamirQuraishi/admit-one) ([live](https://aamirquraishi.github.io/admit-one/)) | Responsive campus event site: search and filter events, read details, register through a validated form and get a ticket. Risograph-poster design with generated SVG posters, dark mode and live countdowns. | HTML, CSS, JavaScript, Local Storage | Done and deployed on GitHub Pages |
 | [**multi-agent_analytics_assistant**](https://github.com/AamirQuraishi/multi-agent_analytics_assistant) | A supervisor agent delegates analytics questions to a data analyst or data scientist agent, running on local models with a chat UI. | Python, CrewAI, Ollama, Streamlit, MCP, DuckDB | MCP server and tests written; connecting them to the agents is next |
 | [**decision-tree-and-XGBoost-optimization**](https://github.com/AamirQuraishi/decision-tree-and-XGBoost-optimization) | Shows an unpruned tree overfitting, fixes it with pruning and 5-fold GridSearchCV, then compares it with XGBoost on movie revenue and Oscar wins. | Python, scikit-learn, XGBoost, Pandas | Done: test R² 0.76 → 0.83 (pruned) → 0.88 (XGBoost) |
